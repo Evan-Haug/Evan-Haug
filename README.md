@@ -8,7 +8,7 @@ Most of my work lives on a self-hosted code forge with its own CI, review and re
 
 | Repositories | Commits, all time | Commits, last 12 months | Pull requests and issues |
 |---:|---:|---:|---:|
-| 159 | 143,111 | 141,299 | 28,292 |
+| 159 | 145,701 | 143,874 | 28,765 |
 
 ![Forge commit activity, last 12 months](forge-activity.svg)
 
@@ -16,4 +16,4 @@ Top languages: Python 57%, TypeScript 13%, HTML 9%, C# 8%, JavaScript 6%, Swift 
 
 **Public stats page:** [forge.leafdesign.ai/assets/showcase](https://forge.leafdesign.ai/assets/showcase/index.html) (statistics only; source code stays private).
 
-<sub>Refreshed 2026-12-04 from the forge's own history.</sub>
+<sub>Refreshed 2026-12-05 from the forge's own history.</sub>
