@@ -8,7 +8,7 @@ Most of my work lives on a self-hosted code forge with its own CI, review and re
 
 | Repositories | Commits, all time | Commits, last 12 months | Pull requests and issues |
 |---:|---:|---:|---:|
-| 163 | 201,505 | 199,587 | 41,013 |
+| 164 | 202,394 | 200,476 | 41,057 |
 
 ![Forge commit activity, last 12 months](forge-activity.svg)
 
